@@ -8,8 +8,8 @@
 |---|---|
 | Inicio | [Volver a Home](/Home) |
 | Descripción del Proyecto | [Ir a Descripción del Proyecto](/Descripción-del-Proyecto) |
-| Requisitos | [Ver Backlogs en Azure Boards](URL_BACKLOGS_AQUI) |
-| Sprints | [Ver Sprints en Azure Boards](URL_SPRINTS_AQUI) |
+| Requisitos | [Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)  |
+| Sprints | [Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201) |
 
 ---
 
@@ -222,5 +222,5 @@ Esta sección resume los códigos de requisitos funcionales de seguridad usados 
 
 [Volver a Home](/Home)  
 [Ir a Descripción del Proyecto](/Descripción-del-Proyecto)  
-[Ver Backlogs en Azure Boards](URL_BACKLOGS_AQUI)  
-[Ver Sprints en Azure Boards](URL_SPRINTS_AQUI)
+[Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)   
+[Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201)
