@@ -8,8 +8,8 @@
 |---|---|
 | Inicio | [Volver a Home](/Home) |
 | Glosario | [Ir a Glosario](/Glosario) |
-| Requisitos | [Ver Backlogs en Azure Boards](URL_BACKLOGS_AQUI) |
-| Sprints | [Ver Sprints en Azure Boards](URL_SPRINTS_AQUI) |
+| Requisitos | [Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories) |
+| Sprints | [Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201) |
 
 ---
 
@@ -65,16 +65,6 @@ El sistema contempla:
 - Manejo seguro de claves criptográficas.
 - Preservación del estado seguro ante fallos.
 
-## Fuera del alcance inicial
-
-El proyecto no contempla inicialmente:
-
-- Integración directa con sistemas judiciales nacionales.
-- Certificación legal oficial por entidades gubernamentales.
-- Despliegue en infraestructura judicial real.
-- Gestión completa de expedientes judiciales externos.
-- Módulos de inteligencia artificial para análisis jurídico.
-
 ## Actores principales
 
 | Actor | Descripción |
@@ -94,11 +84,10 @@ El proyecto no contempla inicialmente:
 | Disponibilidad | Preservación del estado seguro ante fallos del sistema. |
 | Autenticación | Validación de usuarios antes de permitir acciones críticas. |
 | No repudio | Evidencia criptográfica de que el fallo proviene de un juez autorizado. |
-| Privacidad | Anonimato, pseudonimidad, desvinculación e inobservabilidad del juez. |
 
 ## Relación con Azure Boards
 
-Los requisitos, historias de usuario, tareas y planificación del proyecto se gestionan en Azure Boards.
+Los requisitos y planificación de Sprints del proyecto se gestionan en Azure Boards.
 
 | Elemento | Enlace |
 |---|---|
@@ -117,5 +106,5 @@ El sistema permite mantener la validez del documento judicial, registrar evidenc
 
 [Volver a Home](/Home)  
 [Ir a Glosario](/Glosario)  
-[Ver Backlogs en Azure Boards]([Juez Seguro Team Stories Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories))  
-[Ver Sprints en Azure Boards]([Juez Seguro Team Iteration 1 Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201))
+[Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)  
+[Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201)
