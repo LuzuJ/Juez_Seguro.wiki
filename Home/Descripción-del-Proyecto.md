@@ -1,7 +1,10 @@
-#Descripción del Proyecto
+# 01. Descripción del Proyecto
 
 [[_TOC_]]
 
+## Nombre del proyecto
+
+**El Juez Seguro**
 
 ## Problema identificado
 
@@ -31,6 +34,9 @@ Diseñar un sistema seguro que permita la emisión de resoluciones judiciales an
 | 6 | Prevenir manipulación, eliminación o alteración de sentencias y registros. |
 
 ## Alcance del MVP
+
+El MVP contempla:
+
 - Emisión de fallos judiciales por jueces autorizados.
 - Firma criptográfica anónima mediante Firma de Anillo.
 - Verificación de integridad del documento.
@@ -39,3 +45,9 @@ Diseñar un sistema seguro que permita la emisión de resoluciones judiciales an
 - Protección de datos almacenados y transmitidos.
 - Manejo seguro de claves criptográficas.
 
+## Fuera del alcance inicial
+
+- Integración completa con sistemas judiciales nacionales.
+- Firma legal certificada por entidades gubernamentales reales.
+- Implementación productiva en infraestructura judicial crítica.
+- Módulos avanzados de inteligencia artificial para análisis jurídico.
