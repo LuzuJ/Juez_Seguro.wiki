@@ -4,16 +4,20 @@
 
 ## Navegación de la Wiki
 
-| Página | Enlace |
+| Sección | Enlace |
 |---|---|
 | Inicio | [Home](/Home) |
 | Descripción del Proyecto | [Descripción del Proyecto](/Descripción-del-Proyecto) |
-| Arquitectura de Seguridad | [Arquitectura de Seguridad](/Arquitectura-de-Seguridad) |
-| Requisitos Common Criteria | [Requisitos Common Criteria](/Requisitos-Common-Criteria) |
-| Backlog de Seguridad | [Backlog de Seguridad](/Backlog-de-Seguridad) |
-| Criterios de Aceptación | [Criterios de Aceptación](/Criterios-de-Aceptación) |
-| Riesgos y Controles | [Riesgos y Controles](/Riesgos-y-Controles) |
 | Glosario | [Glosario](/Glosario) |
+
+---
+
+## Enlaces a Azure Boards
+
+| Módulo | Enlace |
+|---|---|
+| Requisitos del proyecto | [Ver Backlog en Azure Boards](URL_BACKLOGS_AQUI) |
+| Planificación por sprint | [Ver Sprints en Azure Boards](URL_SPRINTS_AQUI) |
 
 ---
 
@@ -21,12 +25,11 @@
 
 | Campo | Detalle |
 |---|---|
-| Proyecto | El Juez Seguro |
-| Asignatura | Desarrollo de Software Seguro |
-| Tema | Common Criteria Part 2 aplicado a un sistema judicial seguro |
-| Wiki | Juez-Seguro.wiki |
 | Institución | Escuela Politécnica Nacional |
-| Facultad | Facultad de Ingeniería de Sistemas |
+| Facultad | Ingeniería de Sistemas |
+| Carrera | Ingeniería en Software
+| Asignatura | Desarrollo de Software Seguro GR2SW |
+| Proyecto | El Juez Seguro |
 
 ## Integrantes del grupo
 
@@ -45,32 +48,19 @@ Su objetivo es permitir que jueces legalmente autorizados emitan documentos judi
 
 ## Propósito de la Wiki
 
-Esta Wiki centraliza la información relevante del proyecto, incluyendo:
+Esta Wiki centraliza la información relevante del proyecto, mientras que los requisitos, tareas y planificación se gestionan directamente en Azure Boards.
+
+La documentación de la Wiki contiene:
 
 - Descripción general del sistema.
-- Arquitectura de seguridad.
-- Requisitos basados en Common Criteria Part 2.
-- Backlog de seguridad.
-- Criterios de aceptación.
-- Riesgos y controles.
-- Glosario técnico del proyecto.
+- Glosario técnico.
+
+La gestión operativa del proyecto se encuentra en:
+
+- [Backlog de Azure Boards](URL_BACKLOGS_AQUI)
+- [Sprints de Azure Boards](URL_SPRINTS_AQUI)
 
 ## Lectura recomendada
 
-Para comprender el proyecto de forma ordenada, se recomienda revisar las páginas en este orden:
-
 1. [Descripción del Proyecto](/Descripción-del-Proyecto)
-2. [Arquitectura de Seguridad](/Arquitectura-de-Seguridad)
-3. [Requisitos Common Criteria](/Requisitos-Common-Criteria)
-4. [Backlog de Seguridad](/Backlog-de-Seguridad)
-5. [Criterios de Aceptación](/Criterios-de-Aceptación)
-6. [Riesgos y Controles](/Riesgos-y-Controles)
-7. [Glosario](/Glosario)
-
----
-
-## Enlaces rápidos
-
-[Ir a Descripción del Proyecto](/Descripción-del-Proyecto)  
-[Ir a Arquitectura de Seguridad](/Arquitectura-de-Seguridad)  
-[Ir a Requisitos Common Criteria](/Requisitos-Common-Criteria)
+2. [Glosario](/Glosario)
