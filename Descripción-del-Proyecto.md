@@ -1,4 +1,4 @@
-# 01. Descripción del Proyecto
+#Descripción del Proyecto
 
 [[_TOC_]]
 
