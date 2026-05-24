@@ -57,8 +57,8 @@ La documentación de la Wiki contiene:
 
 La gestión operativa del proyecto se encuentra en:
 
-- [Backlog de Azure Boards](URL_BACKLOGS_AQUI)
-- [Sprints de Azure Boards](URL_SPRINTS_AQUI)
+- [Backlog de Azure Boards]([Juez Seguro Team Stories Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories))
+- [Sprints de Azure Boards]([Juez Seguro Team Iteration 1 Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201))
 
 ## Lectura recomendada
 
