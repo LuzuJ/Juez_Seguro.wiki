@@ -31,7 +31,7 @@ El objetivo es que cualquier integrante, docente o evaluador pueda comprender el
 
 | Sección | Descripción |
 |---|---|
-| [Descripción del Proyecto](./01-Descripcion-del-Proyecto) | Presenta el problema, objetivo y alcance del sistema. |
+| [Descripción del Proyecto](./Descripción-del-Proyecto) | Presenta el problema, objetivo y alcance del sistema. |
 | [Arquitectura de Seguridad](./02-Arquitectura-de-Seguridad) | Explica los componentes principales y el flujo seguro. |
 | [Requisitos Common Criteria](./03-Requisitos-Common-Criteria) | Relaciona el proyecto con clases de seguridad de Common Criteria Part 2. |
 | [Backlog de Seguridad](./04-Backlog-de-Seguridad) | Lista los requerimientos priorizados por sprint. |
