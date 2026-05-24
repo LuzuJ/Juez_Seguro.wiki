@@ -102,8 +102,8 @@ Los requisitos, historias de usuario, tareas y planificación del proyecto se ge
 
 | Elemento | Enlace |
 |---|---|
-| Requisitos y backlog | [Ver Backlogs en Azure Boards](URL_BACKLOGS_AQUI) |
-| Planificación por sprint | [Ver Sprints en Azure Boards](URL_SPRINTS_AQUI) |
+| Requisitos y backlog | [Ver Backlogs en Azure Boards]([Juez Seguro Team Stories Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)) |
+| Planificación por sprint | [Ver Sprints en Azure Boards]([Juez Seguro Team Iteration 1 Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201)) |
 
 ## Valor del proyecto
 
@@ -117,5 +117,5 @@ El sistema permite mantener la validez del documento judicial, registrar evidenc
 
 [Volver a Home](/Home)  
 [Ir a Glosario](/Glosario)  
-[Ver Backlogs en Azure Boards](URL_BACKLOGS_AQUI)  
-[Ver Sprints en Azure Boards](URL_SPRINTS_AQUI)
+[Ver Backlogs en Azure Boards]([Juez Seguro Team Stories Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories))  
+[Ver Sprints en Azure Boards]([Juez Seguro Team Iteration 1 Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201))
