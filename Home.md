@@ -2,22 +2,14 @@
 
 [[_TOC_]]
 
-## Navegación de la Wiki
+## Navegación principal
 
 | Sección | Enlace |
 |---|---|
-| Inicio | [Home](/Home) |
-| Descripción del Proyecto | [Descripción del Proyecto](/Descripción-del-Proyecto) |
-| Glosario | [Glosario](/Glosario) |
-
----
-
-## Enlaces a Azure Boards
-
-| Módulo | Enlace |
-|---|---|
-| Requisitos del proyecto | [Ver Backlog en Azure Boards](URL_BACKLOGS_AQUI) |
-| Planificación por sprint | [Ver Sprints en Azure Boards](URL_SPRINTS_AQUI) |
+| Descripción del Proyecto | [Ir a Descripción del Proyecto](/Descripción-del-Proyecto) |
+| Glosario | [Ir a Glosario](/Glosario) |
+| Requisitos del proyecto | [Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories) |
+| Planificación por sprint | [Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201) |
 
 ---
 
@@ -25,11 +17,12 @@
 
 | Campo | Detalle |
 |---|---|
-| Institución | Escuela Politécnica Nacional |
-| Facultad | Ingeniería de Sistemas |
-| Carrera | Ingeniería en Software
-| Asignatura | Desarrollo de Software Seguro GR2SW |
 | Proyecto | El Juez Seguro |
+| Asignatura | Desarrollo de Software Seguro |
+| Tema | Common Criteria Part 2 aplicado a un sistema judicial seguro |
+| Wiki | Juez-Seguro.wiki |
+| Institución | Escuela Politécnica Nacional |
+| Facultad | Facultad de Ingeniería de Sistemas |
 
 ## Integrantes del grupo
 
@@ -44,23 +37,26 @@
 
 **El Juez Seguro** es un sistema judicial de alta seguridad diseñado para proteger la identidad de los magistrados durante la emisión de fallos, sentencias y resoluciones.
 
-Su objetivo es permitir que jueces legalmente autorizados emitan documentos judiciales de manera matemática y criptográficamente anónima, sin exponer su identidad individual al público, a las partes involucradas ni a los administradores del sistema informático.
+El sistema busca que jueces legalmente autorizados puedan emitir documentos judiciales de manera matemática y criptográficamente anónima, manteniendo la validez legal del documento sin exponer la identidad individual del emisor al público, a las partes involucradas ni a los administradores del sistema.
 
 ## Propósito de la Wiki
 
-Esta Wiki centraliza la información relevante del proyecto, mientras que los requisitos, tareas y planificación se gestionan directamente en Azure Boards.
+Esta Wiki sirve como documentación general del proyecto. Aquí se presenta la información base para comprender el sistema, su objetivo, alcance, actores principales y términos técnicos.
 
-La documentación de la Wiki contiene:
+La gestión detallada de requisitos, historias de usuario, tareas y planificación se realiza directamente en Azure Boards.
 
-- Descripción general del sistema.
-- Glosario técnico.
+## Accesos rápidos
 
-La gestión operativa del proyecto se encuentra en:
+- [Descripción del Proyecto](/Descripción-del-Proyecto)
+- [Glosario](/Glosario)
+- [Ver requisitos en Backlogs](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)
+- [Ver planificación en Sprints](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201)
 
-- [Backlog de Azure Boards]([Juez Seguro Team Stories Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories))
-- [Sprints de Azure Boards]([Juez Seguro Team Iteration 1 Backlog - Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201))
+## Organización del trabajo
 
-## Lectura recomendada
-
-1. [Descripción del Proyecto](/Descripción-del-Proyecto)
-2. [Glosario](/Glosario)
+| Elemento | Ubicación |
+|---|---|
+| Información general del proyecto | Wiki |
+| Conceptos técnicos | Glosario de la Wiki |
+| Requisitos funcionales y no funcionales | Azure Boards - Backlogs |
+| Seguimiento del avance por Sprints | Azure Boards - Sprints|
