@@ -17,12 +17,11 @@
 
 | Campo | Detalle |
 |---|---|
-| Proyecto | El Juez Seguro |
-| Asignatura | Desarrollo de Software Seguro |
-| Tema | Common Criteria Part 2 aplicado a un sistema judicial seguro |
-| Wiki | Juez-Seguro.wiki |
 | Institución | Escuela Politécnica Nacional |
 | Facultad | Facultad de Ingeniería de Sistemas |
+| Carrera | Ingeniería en Software |
+| Asignatura | Desarrollo de Software Seguro |
+| Proyecto | El Juez Seguro |
 
 ## Integrantes del grupo
 
@@ -38,12 +37,6 @@
 **El Juez Seguro** es un sistema judicial de alta seguridad diseñado para proteger la identidad de los magistrados durante la emisión de fallos, sentencias y resoluciones.
 
 El sistema busca que jueces legalmente autorizados puedan emitir documentos judiciales de manera matemática y criptográficamente anónima, manteniendo la validez legal del documento sin exponer la identidad individual del emisor al público, a las partes involucradas ni a los administradores del sistema.
-
-## Propósito de la Wiki
-
-Esta Wiki sirve como documentación general del proyecto. Aquí se presenta la información base para comprender el sistema, su objetivo, alcance, actores principales y términos técnicos.
-
-La gestión detallada de requisitos, historias de usuario, tareas y planificación se realiza directamente en Azure Boards.
 
 ## Accesos rápidos
 
