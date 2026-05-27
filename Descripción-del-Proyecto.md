@@ -100,23 +100,6 @@ El principal valor de **El Juez Seguro** es proteger la independencia judicial m
 
 El sistema permite mantener la validez del documento judicial, registrar evidencia de seguridad y reducir riesgos de presión, extorsión o violencia contra los magistrados.
 
-## Arquitectura del proyecto 
-
-[ Cliente de Escritorio: Tauri / Rust ] 
-                 │ 
-                 ▼ 
-(Canal Cifrado: Cloudflare Tunnel) [ API Gateway ] 
-                 │ 
-      ┌──────────┼──────────┐ (mTLS / Red Interna Aislada) 
-      ▼          ▼          ▼ 
-┌────────────┐┌───────────┐┌───────────┐ 
-│Auth-Service││Crypto-Serv││Ledger-Serv│ 
-└─────┬──────┘└─────┬─────┘└─────┬─────┘ 
-      ▼             ▼            ▼ 
- ┌─────────┐ ┌──────────┐ ┌─────────┐ 
- │ DB Auth │ │ Cache/KV │ │ DB Judic│
- └─────────┘ └──────────┘ └─────────┘
-
 ---
 
 ## Enlaces relacionados
