@@ -41,18 +41,8 @@ Cada componente corresponde a un paquete real de `internal/` o `cmd/gateway`.
 
 ## 5. Notas de estado y límites conocidos
 
-- **Firma de umbral (SEC-15) — LÍMITE CONOCIDO.** El producto web firma la sentencia con una
-  clave única del tribunal (Ed25519 estándar, verificable por el validador sin cambios). El
-  protocolo de umbral k-de-n, que reparte la clave entre varios jueces— existe
-  como lógica criptográfica (`frost-ed25519`) pero no se ejecuta en el navegador; llevarlo al
-  cliente web es trabajo futuro. Esto se declara abiertamente: es una decisión de alcance, no
-  una omisión silenciosa.
-- **mTLS.** Efectivo en la red interna (NATS y PostgreSQL con certificados). En el borde público,
-  Caddy termina TLS estándar (HTTPS).
-- **Cifrado del documento.** El documento de la sentencia viaja
-  firmado e íntegro, pero no cifrado extremo a extremo; la confidencialidad la aportan TLS
-  (tránsito) y el cifrado en reposo de la base. Mejora futura.
-- **Estado en memoria del gateway.** Los nonces de sesión y el bloqueo por intentos viven en
-  memoria y se reinician con el gateway; en producción se trasladarían a un almacén con expiración.
-- **Notarización externa.** Contemplada en el diseño original, no
-  implementada; trabajo futuro.
+- **Firma de umbral (SEC-15) — LÍMITE CONOCIDO.** El producto web firma la sentencia con una clave única del tribunal (Ed25519 estándar, verificable por el validador sin cambios). El protocolo de umbral k-de-n, que reparte la clave entre varios jueces— existe como lógica criptográfica (`frost-ed25519`) pero no se ejecuta en el navegador; llevarlo al cliente web es trabajo futuro. Esto se declara abiertamente: es una decisión de alcance, no una omisión silenciosa.
+- **mTLS.** Efectivo en la red interna (NATS y PostgreSQL con certificados). En el borde público, Caddy termina TLS estándar (HTTPS).
+- **Cifrado del documento.** El documento de la sentencia viaja firmado e íntegro, pero no cifrado extremo a extremo; la confidencialidad la aportan TLS (tránsito) y el cifrado en reposo de la base. Mejora futura.
+- **Estado en memoria del gateway.** Los nonces de sesión y el bloqueo por intentos viven en memoria y se reinician con el gateway; en producción se trasladarían a un almacén con expiración.
+- **Notarización externa.** Contemplada en el diseño original, no implementada, trabajo futuro.
