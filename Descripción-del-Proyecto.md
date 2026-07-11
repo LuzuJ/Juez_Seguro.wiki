@@ -6,7 +6,7 @@
 
 | Sección | Enlace |
 |---|---|
-| Inicio | [Volver a Home](/Home) |
+| Inicio | [Volver a Home](/1.-Home) |
 | Glosario | [Ir a Glosario](/0.-Glosario) |
 | Requisitos | [Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories) |
 | Sprints | [Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201) |
@@ -104,7 +104,7 @@ El sistema permite mantener la validez del documento judicial, registrar evidenc
 
 ## Enlaces relacionados
 
-[Volver a Home](/Home)  
+[Volver a Home](/1.-Home)  
 [Ir a Glosario](/0.-Glosario)  
 [Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)  
 [Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201)
