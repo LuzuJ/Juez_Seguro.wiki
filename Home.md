@@ -7,7 +7,7 @@
 | Sección | Enlace |
 |---|---|
 | Descripción del Proyecto | [Ir a Descripción del Proyecto](/Descripción-del-Proyecto) |
-| Glosario | [Ir a Glosario](/Glosario) |
+| Glosario | [Ir a Glosario](/0.-Glosario) |
 | Requisitos del proyecto | [Ver Backlogs en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories) |
 | Planificación por sprint | [Ver Sprints en Azure Boards](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201) |
 
@@ -41,7 +41,7 @@ El sistema busca que jueces legalmente autorizados puedan emitir documentos judi
 ## Accesos rápidos
 
 - [Descripción del Proyecto](/Descripción-del-Proyecto)
-- [Glosario](/Glosario)
+- [Glosario](/0.-Glosario)
 - [Ver requisitos en Backlogs](https://dev.azure.com/LynxCore/Juez%20Seguro/_backlogs/backlog/Juez%20Seguro%20Team/Stories)
 - [Ver planificación en Sprints](https://dev.azure.com/LynxCore/Juez%20Seguro/_sprints/backlog/Juez%20Seguro%20Team/Juez%20Seguro/Iteration%201)
 
